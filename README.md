@@ -1,2 +1,1 @@
-# MultiKits
-Plugin de kits
+# Discord Bot
